@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D1A,50:2E1A47,100:E898D5&height=210&section=header&text=TRAINING%20ARC%20•%20MYNK&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=第01章%20%7C%20C%2B%2B%20•%20Python%20•%20Backend%20%26%20SaaS%20Builder&descSize=16&descAlignY=62&descColor=C4B5FD" alt="Training Arc Banner" />
+<img width="100%" src="./banner.svg" alt="MYNK Training Arc Banner" />
+
 
 <!-- Animated Subtitle -->
 <a href="https://github.com/mynkk47">
