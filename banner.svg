@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="MYNK Training Arc GitHub Banner">
+  <defs>
+    
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090814" />
+      <stop offset="45%" stop-color="#17102E" />
+      <stop offset="80%" stop-color="#2E1647" />
+      <stop offset="100%" stop-color="#4A1D5C" />
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB8EC" stop-opacity="0.75" />
+      <stop offset="45%" stop-color="#E898D5" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2E1647" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="moonFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0FA" />
+      <stop offset="60%" stop-color="#F6B8E8" />
+      <stop offset="100%" stop-color="#D97BC7" />
+    </linearGradient>
+
+    <linearGradient id="fujiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3E2A64" />
+      <stop offset="55%" stop-color="#241842" />
+      <stop offset="100%" stop-color="#120D24" />
+    </linearGradient>
+
+    <linearGradient id="snowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+
+    <linearGradient id="lakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1747" />
+      <stop offset="50%" stop-color="#160E2C" />
+      <stop offset="100%" stop-color="#090814" />
+    </linearGradient>
+
+    <linearGradient id="leftFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090814" stop-opacity="0.96" />
+      <stop offset="48%" stop-color="#0C0A1C" stop-opacity="0.86" />
+      <stop offset="72%" stop-color="#130E29" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#130E29" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E9E4FF" />
+      <stop offset="100%" stop-color="#E898D5" />
+    </linearGradient>
+
+    <linearGradient id="kanjiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DCE4FF" />
+      <stop offset="100%" stop-color="#8C99C9" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="400" rx="18" />
+    </clipPath>
+
+    <style>
+      .eyebrow {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 3.5px;
+        fill: #C4B5FD;
+      }
+      .kanji {
+        font-family: 'Hiragino Sans', 'Meiryo', 'Noto Sans JP', sans-serif;
+        font-weight: 900;
+        font-size: 46px;
+        fill: url(#kanjiGrad);
+      }
+      .hero-name {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-weight: 900;
+        font-size: 74px;
+        letter-spacing: 4px;
+        fill: url(#titleGrad);
+      }
+      .subtitle {
+        font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+        font-weight: 500;
+        font-size: 14px;
+        letter-spacing: 1px;
+        fill: #A5A3C7;
+      }
+      .pill-text-dark {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-weight: 800;
+        font-size: 13px;
+        fill: #120E24;
+      }
+      .pill-text-light {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        fill: #F1EEFF;
+      }
+      .footer-text {
+        font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+        font-size: 12px;
+        fill: #7F7C9E;
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatPetal {
+        0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.9; }
+        50% { transform: translate(-18px, 14px) rotate(22deg); opacity: 0.65; }
+        100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.9; }
+      }
+      .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.5s ease-in-out infinite 1.1s; }
+      .petal { animation: floatPetal 6s ease-in-out infinite; }
+      .petal-slow { animation: floatPetal 8s ease-in-out infinite 2s; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1200" height="400" fill="url(#skyGrad)" />
+
+    
+    <g fill="#FFFFFF">
+      <circle cx="660" cy="48" r="1.4" class="star-a" />
+      <circle cx="725" cy="82" r="1.8" class="star-b" />
+      <circle cx="790" cy="36" r="1.2" class="star-a" />
+      <circle cx="845" cy="64" r="1.5" class="star-b" />
+      <circle cx="1025" cy="52" r="1.8" class="star-a" />
+      <circle cx="1080" cy="96" r="1.3" class="star-b" />
+      <circle cx="1145" cy="42" r="1.6" class="star-a" />
+      <circle cx="695" cy="130" r="1.1" class="star-b" />
+      <circle cx="1010" cy="118" r="1.4" class="star-a" />
+      
+      <line x1="740" y1="108" x2="805" y2="78" stroke="#E898D5" stroke-width="1.3" stroke-linecap="round" opacity="0.7" />
+      <circle cx="740" cy="108" r="2" fill="#FFFFFF" />
+    </g>
+
+    
+    <circle cx="935" cy="138" r="145" fill="url(#moonGlow)" />
+    <circle cx="935" cy="138" r="64" fill="url(#moonFill)" />
+    
+    <circle cx="916" cy="122" r="12" fill="#E69DD8" opacity="0.35" />
+    <circle cx="952" cy="148" r="16" fill="#D582C6" opacity="0.28" />
+    <circle cx="928" cy="162" r="8" fill="#E69DD8" opacity="0.3" />
+
+    
+    <path d="M740,185 Q790,162 845,176 Q890,152 945,168 Q1010,148 1075,174 Q1135,162 1200,185 L1200,240 L740,240 Z" fill="#3B1D5E" opacity="0.55" />
+    <path d="M810,164 Q855,148 900,160 Q950,142 1005,158 Q1045,148 1095,166 L1095,190 L810,190 Z" fill="#5D2A7A" opacity="0.35" />
+
+    
+    <path d="M560,285 L655,222 L735,252 L810,208 L935,245 L1065,205 L1145,235 L1200,215 L1200,290 L560,290 Z" fill="#1B1336" />
+
+    
+    <path d="M745,286 L898,170 Q935,158 972,170 L1125,286 Z" fill="url(#fujiGrad)" />
+    
+    <path d="M898,170 Q935,158 972,170 L1006,196 L985,190 L972,208 L952,193 L935,212 L918,194 L896,208 L884,191 L864,196 Z" fill="url(#snowGrad)" />
+
+    
+    <rect x="0" y="285" width="1200" height="115" fill="url(#lakeGrad)" />
+    
+    <g opacity="0.55">
+      <rect x="895" y="294" width="80" height="3" rx="1.5" fill="#F6B8E8" />
+      <rect x="878" y="304" width="114" height="3" rx="1.5" fill="#E898D5" />
+      <rect x="902" y="315" width="66" height="2.5" rx="1.2" fill="#C4B5FD" />
+      <rect x="888" y="327" width="92" height="2.5" rx="1.2" fill="#E898D5" />
+      <rect x="910" y="340" width="52" height="2" rx="1" fill="#F6B8E8" />
+      <rect x="898" y="354" width="74" height="2" rx="1" fill="#C4B5FD" />
+      <rect x="916" y="368" width="40" height="2" rx="1" fill="#E898D5" />
+    </g>
+
+    
+    <g fill="#F5B700" opacity="0.85">
+      <circle cx="775" cy="283" r="1.5" />
+      <circle cx="788" cy="282" r="1.2" />
+      <circle cx="804" cy="284" r="1.5" />
+      <circle cx="820" cy="283" r="1.2" />
+      <circle cx="1055" cy="283" r="1.5" />
+      <circle cx="1072" cy="282" r="1.4" />
+      <circle cx="1090" cy="284" r="1.6" />
+      <circle cx="1110" cy="282" r="1.3" />
+    </g>
+
+    
+    <g fill="#0A0817">
+      <polygon points="1105,285 1165,285 1158,266 1112,266" />
+      <polygon points="1095,268 1175,268 1152,254 1118,254" />
+      <polygon points="1104,254 1166,254 1148,240 1122,240" />
+      <polygon points="1114,240 1156,240 1135,222" />
+      <rect x="1133" y="210" width="4" height="14" />
+      
+      <rect x="1131" y="272" width="8" height="7" rx="1" fill="#F5B700" opacity="0.75" />
+    </g>
+
+    
+    <g fill="#0B0818">
+      
+      <path d="M845,326 Q915,335 985,326 L980,336 Q915,343 850,336 Z" />
+      
+      <rect x="862" y="346" width="106" height="6" rx="1" />
+      
+      <rect x="910" y="335" width="10" height="15" />
+      
+      <rect x="876" y="334" width="9" height="66" />
+      <rect x="945" y="334" width="9" height="66" />
+    </g>
+
+    
+    <g>
+      <path d="M1200,15 Q1135,38 1075,78 M1140,38 Q1110,18 1065,12 M1165,58 Q1145,98 1118,125" stroke="#180D29" stroke-width="4" fill="none" stroke-linecap="round" />
+      <g fill="#F49CE0">
+        <circle cx="1172" cy="24" r="7" opacity="0.9" />
+        <circle cx="1152" cy="36" r="9" opacity="0.85" />
+        <circle cx="1126" cy="48" r="8" opacity="0.9" />
+        <circle cx="1096" cy="64" r="7" opacity="0.85" />
+        <circle cx="1076" cy="76" r="6" opacity="0.8" />
+        <circle cx="1186" cy="52" r="8" opacity="0.9" />
+        <circle cx="1156" cy="74" r="9" opacity="0.85" />
+        <circle cx="1134" cy="102" r="7" opacity="0.85" />
+        <circle cx="1116" cy="124" r="6" opacity="0.75" />
+        <circle cx="1092" cy="20" r="8" opacity="0.8" />
+        <circle cx="1064" cy="14" r="7" opacity="0.75" />
+      </g>
+      <g fill="#FFD6F4">
+        <circle cx="1166" cy="28" r="3.5" />
+        <circle cx="1130" cy="46" r="3.5" />
+        <circle cx="1154" cy="70" r="4" />
+        <circle cx="1098" cy="62" r="3" />
+        <circle cx="1136" cy="100" r="3" />
+      </g>
+    </g>
+
+    
+    <g fill="#F8B4E8" class="petal">
+      <ellipse cx="1040" cy="115" rx="4.5" ry="2.2" transform="rotate(-28 1040 115)" />
+      <ellipse cx="835" cy="95" rx="4" ry="2" transform="rotate(20 835 95)" />
+      <ellipse cx="1090" cy="195" rx="4.5" ry="2.2" transform="rotate(-15 1090 195)" />
+    </g>
+    <g fill="#E898D5" class="petal-slow">
+      <ellipse cx="775" cy="165" rx="4" ry="2" transform="rotate(35 775 165)" />
+      <ellipse cx="1015" cy="225" rx="3.8" ry="1.9" transform="rotate(-35 1015 225)" />
+      <ellipse cx="705" cy="75" rx="3.5" ry="1.8" transform="rotate(15 705 75)" />
+    </g>
+
+    
+    <rect width="1200" height="400" fill="url(#leftFade)" />
+
+    
+    
+    <text x="64" y="76" class="eyebrow" filter="url(#softGlow)">EPISODE 01 · TRAINING ARC</text>
+
+    
+    <text x="62" y="136" class="kanji">第01話</text>
+    <text x="60" y="216" class="hero-name" filter="url(#softGlow)">MYNK</text>
+
+    
+    <text x="64" y="250" class="subtitle">C++ · Python · Backend Systems · Aahar FoodTech SaaS</text>
+
+    
+    <g transform="translate(62, 274)">
+      
+      <rect x="0" y="0" width="144" height="34" rx="17" fill="#F5B700" />
+      <text x="72" y="21.5" text-anchor="middle" class="pill-text-dark">★ 5-Star C++</text>
+
+      
+      <rect x="156" y="0" width="154" height="34" rx="17" fill="#C4B5FD" />
+      <text x="233" y="21.5" text-anchor="middle" class="pill-text-dark">Rank #84K HR</text>
+
+      
+      <rect x="322" y="0" width="142" height="34" rx="17" fill="#E898D5" />
+      <text x="393" y="21.5" text-anchor="middle" class="pill-text-dark">120+ DSA</text>
+
+      
+      <rect x="476" y="0" width="126" height="34" rx="17" fill="#3E3C56" stroke="#6B6791" stroke-width="1" />
+      <text x="539" y="21.5" text-anchor="middle" class="pill-text-light">5 Certs</text>
+    </g>
+
+    
+    <text x="64" y="356" class="footer-text">github.com/mynkk47  ·  hackerrank.com/profile/mynkgaming47</text>
+
+    
+    <rect x="1" y="1" width="1198" height="398" rx="18" fill="none" stroke="#4D3D73" stroke-width="1.5" opacity="0.65" />
+  </g>
+</svg>
